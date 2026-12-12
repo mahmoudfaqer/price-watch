@@ -1,0 +1,62 @@
+{
+  "currency": "EGP",
+  "products": [
+    {
+      "id": "haier-hw80-bp14929as6",
+      "name": "غسالة Haier أوتوماتيك 8 كجم",
+      "name_en": "Haier Front Load Inverter Washing Machine 8 kg",
+      "model": "HW80-BP14929AS6",
+      "category": "غسالات",
+      "target": 16500,
+      "offers": [
+        {
+          "store": "homzmart",
+          "url": "https://homzmart.com/en/p/haier-front-load-inverter-washing-machine-8-kg-silver-hw80-bp14929as6--GOLA104180008"
+        },
+        {
+          "store": "raya",
+          "url": "https://www.rayashop.com/en/haier-digital-front-load-full-automatic-washing-machine-with-inverter-technology-8-kg-silver-hw80-bp14929as6-104180008-goldenha"
+        }
+      ]
+    },
+    {
+      "id": "samsung-ua43f6000",
+      "name": "تلفزيون Samsung سمارت 43 بوصة",
+      "name_en": "Samsung 43-inch Smart LED FHD TV",
+      "model": "UA43F6000FU",
+      "category": "تلفزيونات",
+      "offers": [
+        {
+          "store": "homzmart",
+          "url": "https://homzmart.com/en/p/samsung-43-inch-smart-led-fhd-tv-built-in-receiver-black-2025-43f6000fu--GOLA135300071"
+        }
+      ]
+    },
+    {
+      "id": "toshiba-tw-bk90gf4egmk",
+      "name": "غسالة Toshiba أوتوماتيك 8 كجم",
+      "name_en": "Toshiba Front Load Washing Machine 8 kg",
+      "model": "TW-BK90GF4EG(MK)",
+      "category": "غسالات",
+      "offers": [
+        {
+          "store": "raya",
+          "url": "https://www.rayashop.com/en/toshiba-front-load-full-automatic-washing-machine-with-inverter-technology-8-kg-morandi-grey-tw-bk90gf4egmk-3"
+        }
+      ]
+    },
+    {
+      "id": "homzmart-wood-wardrobe",
+      "name": "دولاب خشب أوروبي 80×40×176",
+      "name_en": "European Union Wood Wardrobe 80x40x176 cm",
+      "model": "JOUFURHCON94230",
+      "category": "أثاث",
+      "offers": [
+        {
+          "store": "homzmart",
+          "url": "https://homzmart.com/en/p/european-union-wood-wardrobe-80x40x176-cm--JOUFURHCON94230"
+        }
+      ]
+    }
+  ]
+}
