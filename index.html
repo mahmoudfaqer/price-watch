@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سعر — متتبع أسعار المتاجر المصرية</title>
+<meta name="description" content="متتبع أسعار بيقرا سعر المنتج من صفحة المتجر نفسه كل ٦ ساعات، بيحفظ التاريخ، وبيقولك لما السعر ينزل.">
+<meta name="theme-color" content="#0f0d0c">
+<meta property="og:title" content="سعر — متتبع أسعار المتاجر المصرية">
+<meta property="og:description" content="سعر المنتج من صفحة المتجر، محفوظ بالتاريخ، مع تنبيه لما ينزل.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand">
+      <b>سعر</b><span class="tick"></span><small>Price Watch · Egypt</small>
+    </div>
+    <div class="status" id="status">
+      <span class="live" id="live"></span>
+      <span>آخر رصد <b id="last-run">—</b></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <h1>أسعار المتاجر المصرية، مرصودة ومحفوظة.</h1>
+    <p>
+      كل سعر هنا مقروء من صفحة المنتج في المتجر نفسه، مش من إعلان ولا من تقدير.
+      كل قراءة بتتحفظ بتاريخها، فالخط اللي تحت كل منتج هو اللي حصل فعلاً. لما السعر ينزل،
+      بيوصلك تنبيه.
+    </p>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section class="alerts" id="alerts" aria-live="polite"></section>
+
+  <section class="controls">
+    <div class="search">
+      <input id="q" type="search" placeholder="دوّر على منتج أو موديل…" autocomplete="off" aria-label="بحث">
+    </div>
+    <div class="chips" id="chips"></div>
+  </section>
+
+  <section class="list" id="list"></section>
+
+  <section class="coverage">
+    <h2>المتاجر</h2>
+    <div class="cov" id="coverage"></div>
+    <p class="hint" id="coverage-note"></p>
+  </section>
+
+  <footer class="site-footer">
+    <p>
+      <b>إزاي بيشتغل:</b> مهمة مجدولة بتفتح صفحة كل منتج كل ٦ ساعات، بتقرا السعر والحالة من بيانات
+      المنتج الرسمية في الصفحة (schema.org)، وبتحفظ القراءة في ملف الأسعار.
+    </p>
+    <p>
+      <b>لو المتجر رفض القراءة:</b> السعر القديم بيفضل معروض ومتعلم عليه إنه قديم، ومش بيتبدل بتقدير.
+      المتاجر اللي بتقفل الباب على القراءة من سيرفر مكتوبة فوق باسمها وسببها، عشان تعرف إن المقارنة
+      دي مش السوق كله.
+    </p>
+    <p>
+      <b>التنبيه:</b> لما السعر ينزل، أو يوصل للسعر المستهدف، بتتعمل issue على المستودع —
+      وجيت هب بيبعت إيميل بيها. مفيش حساب ولا تطبيق تثبته.
+    </p>
+    <p>
+      الكود والبيانات: <a id="repo-link" href="#" rel="noreferrer">github.com/mahmoudfaqer/price-watch</a>
+    </p>
+  </footer>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
