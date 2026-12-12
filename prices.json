@@ -1,0 +1,186 @@
+{
+  "generated_at": "2026-12-12T15:19:20Z",
+  "currency": "EGP",
+  "stores": [
+    {
+      "id": "raya",
+      "name": "Raya Shop",
+      "domain": "rayashop.com",
+      "status": "ok",
+      "last_ok": "2026-12-12T15:19:20Z",
+      "error": ""
+    },
+    {
+      "id": "homzmart",
+      "name": "Homzmart",
+      "domain": "homzmart.com",
+      "status": "ok",
+      "last_ok": "2026-12-12T15:19:20Z",
+      "error": ""
+    }
+  ],
+  "not_watched": [
+    {
+      "name": "Amazon.eg",
+      "domain": "amazon.eg",
+      "why": "بيرفض أي قراءة من سيرفر وبيرجّع صفحة تحقق، وممنوع في شروط الاستخدام."
+    },
+    {
+      "name": "Noon Egypt",
+      "domain": "noon.com",
+      "why": "مش بيرد على طلبات السيرفر خالص (اتصال مقطوع)."
+    },
+    {
+      "name": "Jumia",
+      "domain": "jumia.com.eg",
+      "why": "الـ robots بيسمح بالقراءة للبوتات المعروفة، لكن Cloudflare بيقفل أي طلب من سيرفر."
+    },
+    {
+      "name": "2B",
+      "domain": "2b.com.eg",
+      "why": "Cloudflare بيمنع الطلب من سيرفر."
+    },
+    {
+      "name": "B.TECH",
+      "domain": "btech.com",
+      "why": "الصفحة بتتقرأ، لكن شروط الاستخدام بتمنع صراحة استخدام robots أو data mining."
+    },
+    {
+      "name": "Elaraby Group",
+      "domain": "elarabygroup.com",
+      "why": "بيرد في الأول وبعد كام طلب بيبدأ يرجّع صفحة فاضية، مش مستقر للرصد الدوري."
+    }
+  ],
+  "products": [
+    {
+      "id": "haier-hw80-bp14929as6",
+      "name": "غسالة Haier أوتوماتيك 8 كجم",
+      "name_en": "Haier Front Load Inverter Washing Machine 8 kg",
+      "model": "HW80-BP14929AS6",
+      "category": "غسالات",
+      "target": 16500,
+      "offers": [
+        {
+          "store": "homzmart",
+          "url": "https://homzmart.com/en/p/haier-front-load-inverter-washing-machine-8-kg-silver-hw80-bp14929as6--GOLA104180008",
+          "history": [
+            {
+              "t": "2026-12-12T15:19:20Z",
+              "p": 17685.0,
+              "s": true
+            }
+          ],
+          "price": 17685.0,
+          "in_stock": true,
+          "currency": "EGP",
+          "title": "Haier Front Load Inverter Washing Machine 8 kg Silver – HW80-BP14929AS6",
+          "checked_at": "2026-12-12T15:19:20Z",
+          "stale": false
+        },
+        {
+          "store": "raya",
+          "url": "https://www.rayashop.com/en/haier-digital-front-load-full-automatic-washing-machine-with-inverter-technology-8-kg-silver-hw80-bp14929as6-104180008-goldenha",
+          "history": [
+            {
+              "t": "2026-12-12T15:19:20Z",
+              "p": 18647.9,
+              "s": true
+            }
+          ],
+          "price": 18647.9,
+          "in_stock": true,
+          "currency": "EGP",
+          "title": "Haier Digital Front Load Full Automatic Washing Machine With Inverter Technology, 8 Kg, Silver - HW80-BP14929AS6",
+          "checked_at": "2026-12-12T15:19:20Z",
+          "stale": false
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "id": "samsung-ua43f6000",
+      "name": "تلفزيون Samsung سمارت 43 بوصة",
+      "name_en": "Samsung 43-inch Smart LED FHD TV",
+      "model": "UA43F6000FU",
+      "category": "تلفزيونات",
+      "target": null,
+      "offers": [
+        {
+          "store": "homzmart",
+          "url": "https://homzmart.com/en/p/samsung-43-inch-smart-led-fhd-tv-built-in-receiver-black-2025-43f6000fu--GOLA135300071",
+          "history": [
+            {
+              "t": "2026-12-12T15:19:20Z",
+              "p": 15407.0,
+              "s": true
+            }
+          ],
+          "price": 15407.0,
+          "in_stock": true,
+          "currency": "EGP",
+          "title": "Samsung 43-Inch Smart LED FHD TV Built-in Receiver Black (2025) – 43F6000FU",
+          "checked_at": "2026-12-12T15:19:20Z",
+          "stale": false
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "id": "toshiba-tw-bk90gf4egmk",
+      "name": "غسالة Toshiba أوتوماتيك 8 كجم",
+      "name_en": "Toshiba Front Load Washing Machine 8 kg",
+      "model": "TW-BK90GF4EG(MK)",
+      "category": "غسالات",
+      "target": null,
+      "offers": [
+        {
+          "store": "raya",
+          "url": "https://www.rayashop.com/en/toshiba-front-load-full-automatic-washing-machine-with-inverter-technology-8-kg-morandi-grey-tw-bk90gf4egmk-3",
+          "history": [
+            {
+              "t": "2026-12-12T15:19:20Z",
+              "p": 20199.0,
+              "s": true
+            }
+          ],
+          "price": 20199.0,
+          "in_stock": true,
+          "currency": "EGP",
+          "title": "TOSHIBA Digital Front Load Full Automatic Washing Machine With Inverter Technology, 8 Kg, Morandi Grey - TW-BK90GF4EG(MK)",
+          "checked_at": "2026-12-12T15:19:20Z",
+          "stale": false
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "id": "homzmart-wood-wardrobe",
+      "name": "دولاب خشب أوروبي 80×40×176",
+      "name_en": "European Union Wood Wardrobe 80x40x176 cm",
+      "model": "JOUFURHCON94230",
+      "category": "أثاث",
+      "target": null,
+      "offers": [
+        {
+          "store": "homzmart",
+          "url": "https://homzmart.com/en/p/european-union-wood-wardrobe-80x40x176-cm--JOUFURHCON94230",
+          "history": [
+            {
+              "t": "2026-12-12T15:19:20Z",
+              "p": 6129.0,
+              "s": true
+            }
+          ],
+          "price": 6129.0,
+          "in_stock": true,
+          "currency": "EGP",
+          "title": "European Union Wood Wardrobe - 80x40x176 cm",
+          "checked_at": "2026-12-12T15:19:20Z",
+          "stale": false
+        }
+      ],
+      "alerts": []
+    }
+  ],
+  "alerts": []
+}
