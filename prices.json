@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:58:46Z",
+  "generated_at": "2026-12-27T19:52:53Z",
   "currency": "EGP",
   "stores": [
     {
@@ -7,7 +7,7 @@
       "name": "Raya Shop",
       "domain": "rayashop.com",
       "status": "ok",
-      "last_ok": "2026-12-27T13:58:46Z",
+      "last_ok": "2026-12-27T19:52:53Z",
       "error": ""
     },
     {
@@ -15,7 +15,7 @@
       "name": "Homzmart",
       "domain": "homzmart.com",
       "status": "ok",
-      "last_ok": "2026-12-27T13:58:46Z",
+      "last_ok": "2026-12-27T19:52:53Z",
       "error": ""
     }
   ],
@@ -233,13 +233,18 @@
               "t": "2026-12-27T13:58:46Z",
               "p": 18632.0,
               "s": true
+            },
+            {
+              "t": "2026-12-27T19:52:53Z",
+              "p": 18632.0,
+              "s": true
             }
           ],
           "price": 18632.0,
           "in_stock": true,
           "currency": "EGP",
           "title": "Haier Front Load Inverter Washing Machine 8 kg Silver – HW80-BP14929AS6",
-          "checked_at": "2026-12-27T13:58:46Z",
+          "checked_at": "2026-12-27T19:52:53Z",
           "stale": false
         },
         {
@@ -555,13 +560,18 @@
               "t": "2026-12-27T13:58:46Z",
               "p": 18647.9,
               "s": false
+            },
+            {
+              "t": "2026-12-27T19:52:53Z",
+              "p": 18647.9,
+              "s": false
             }
           ],
           "price": 18647.9,
           "in_stock": false,
           "currency": "EGP",
           "title": "Haier Digital Front Load Full Automatic Washing Machine With Inverter Technology, 8 Kg, Silver - HW80-BP14929AS6",
-          "checked_at": "2026-12-27T13:58:46Z",
+          "checked_at": "2026-12-27T19:52:53Z",
           "stale": false
         }
       ],
@@ -733,13 +743,18 @@
               "t": "2026-12-27T13:58:46Z",
               "p": 15407.0,
               "s": true
+            },
+            {
+              "t": "2026-12-27T19:52:53Z",
+              "p": 15407.0,
+              "s": true
             }
           ],
           "price": 15407.0,
           "in_stock": true,
           "currency": "EGP",
           "title": "Samsung 43-Inch Smart LED FHD TV Built-in Receiver Black (2025) – 43F6000FU",
-          "checked_at": "2026-12-27T13:58:46Z",
+          "checked_at": "2026-12-27T19:52:53Z",
           "stale": false
         }
       ],
@@ -1066,13 +1081,18 @@
               "t": "2026-12-27T13:58:46Z",
               "p": 20199.0,
               "s": true
+            },
+            {
+              "t": "2026-12-27T19:52:53Z",
+              "p": 20199.0,
+              "s": true
             }
           ],
           "price": 20199.0,
           "in_stock": true,
           "currency": "EGP",
           "title": "TOSHIBA Digital Front Load Full Automatic Washing Machine With Inverter Technology, 8 Kg, Morandi Grey - TW-BK90GF4EG(MK)",
-          "checked_at": "2026-12-27T13:58:46Z",
+          "checked_at": "2026-12-27T19:52:53Z",
           "stale": false
         }
       ],
@@ -1394,13 +1414,18 @@
               "t": "2026-12-27T13:58:46Z",
               "p": 9339.0,
               "s": true
+            },
+            {
+              "t": "2026-12-27T19:52:53Z",
+              "p": 9339.0,
+              "s": true
             }
           ],
           "price": 9339.0,
           "in_stock": true,
           "currency": "EGP",
           "title": "European Union Wood Wardrobe - 80x40x176 cm",
-          "checked_at": "2026-12-27T13:58:46Z",
+          "checked_at": "2026-12-27T19:52:53Z",
           "stale": false
         }
       ],
