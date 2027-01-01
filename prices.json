@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:19:40Z",
+  "generated_at": "2027-01-01T08:22:20Z",
   "currency": "EGP",
   "stores": [
     {
@@ -7,7 +7,7 @@
       "name": "Raya Shop",
       "domain": "rayashop.com",
       "status": "ok",
-      "last_ok": "2027-01-01T02:19:40Z",
+      "last_ok": "2027-01-01T08:22:20Z",
       "error": ""
     },
     {
@@ -15,7 +15,7 @@
       "name": "Homzmart",
       "domain": "homzmart.com",
       "status": "partial",
-      "last_ok": "2027-01-01T02:19:40Z",
+      "last_ok": "2027-01-01T08:22:20Z",
       "error": "مفيش سعر في بيانات الصفحة (JSON-LD)"
     }
   ],
@@ -711,13 +711,18 @@
               "t": "2027-01-01T02:19:40Z",
               "p": 18647.9,
               "s": false
+            },
+            {
+              "t": "2027-01-01T08:22:20Z",
+              "p": 18647.9,
+              "s": false
             }
           ],
           "price": 18647.9,
           "in_stock": false,
           "currency": "EGP",
           "title": "Haier Digital Front Load Full Automatic Washing Machine With Inverter Technology, 8 Kg, Silver - HW80-BP14929AS6",
-          "checked_at": "2027-01-01T02:19:40Z",
+          "checked_at": "2027-01-01T08:22:20Z",
           "stale": false
         }
       ],
@@ -1378,13 +1383,18 @@
               "t": "2027-01-01T02:19:40Z",
               "p": 19499.0,
               "s": true
+            },
+            {
+              "t": "2027-01-01T08:22:20Z",
+              "p": 19499.0,
+              "s": true
             }
           ],
           "price": 19499.0,
           "in_stock": true,
           "currency": "EGP",
           "title": "TOSHIBA Digital Front Load Full Automatic Washing Machine With Inverter Technology, 8 Kg, Morandi Grey - TW-BK90GF4EG(MK)",
-          "checked_at": "2027-01-01T02:19:40Z",
+          "checked_at": "2027-01-01T08:22:20Z",
           "stale": false
         }
       ],
@@ -1397,7 +1407,7 @@
           "from": 20199.0,
           "to": 19499.0,
           "pct": 3.5,
-          "at": "2027-01-01T02:19:40Z",
+          "at": "2027-01-01T08:22:20Z",
           "kind": "drop"
         }
       ]
@@ -1798,13 +1808,18 @@
               "t": "2027-01-01T02:19:40Z",
               "p": 9910.0,
               "s": true
+            },
+            {
+              "t": "2027-01-01T08:22:20Z",
+              "p": 9910.0,
+              "s": true
             }
           ],
           "price": 9910.0,
           "in_stock": true,
           "currency": "EGP",
           "title": "European Union Wood Wardrobe - 80x40x176 cm",
-          "checked_at": "2027-01-01T02:19:40Z",
+          "checked_at": "2027-01-01T08:22:20Z",
           "stale": false
         }
       ],
